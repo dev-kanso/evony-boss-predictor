@@ -497,7 +497,7 @@ Predicted: ${r.victory ? 'Victory' : 'Defeat'}, wounded ${r.wounded} (${r.woundP
 Actual result: <fill in>
 Actual wounded: <fill in>
 `);
-  return `https://github.com/warden-cmyk/evony-boss-predictor/issues/new?title=${title}&body=${body}`;
+  return `https://github.com/dev-kanso/evony-boss-predictor/issues/new?title=${title}&body=${body}`;
 }
 
 /* -------------------------------- EVENTS ---------------------------------- */
