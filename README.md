@@ -2,9 +2,9 @@
 
 A static, deterministic PvE monster/boss outcome calculator for **Evony: The
 King's Return**, part of the
-[Evony Tools hub](https://warden-cmyk.github.io/evony-tools/).
+[Evony Tools hub](https://dev-kanso.github.io/evony-tools/).
 
-**Live site:** https://warden-cmyk.github.io/evony-boss-predictor/
+**Live site:** https://dev-kanso.github.io/evony-boss-predictor/
 
 - No backend, no login, no accounts, no API calls.
 - Pure HTML/CSS/JS: `index.html`, `style.css`, `data.js`, `app.js`.
@@ -20,7 +20,7 @@ The site is fully static and needs no build step or dependencies.
 1. In the repository, open **Settings → Pages**.
 2. Set the source to **Deploy from a branch**, choose `main` and `/ (root)`.
 3. The site is published at
-   `https://warden-cmyk.github.io/evony-boss-predictor/`.
+   `https://dev-kanso.github.io/evony-boss-predictor/`.
 
 To run locally, serve the folder with any static server, e.g.
 `python3 -m http.server`, and open `http://localhost:8000/`. (`data.js` must
@@ -132,7 +132,7 @@ This is the crowd-sourced tuning loop, with zero backend required.
 
 Corrections to monster data or the calculation are welcome — use the in-app
 **Report a Correction on GitHub** button or open an issue at
-https://github.com/warden-cmyk/evony-boss-predictor/issues.
+https://github.com/dev-kanso/evony-boss-predictor/issues.
 
 ## Disclaimer
 
